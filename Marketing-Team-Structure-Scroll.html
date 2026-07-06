@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الهيكل التنظيمي لفريق التسويق</title>
+  <style>
+    :root {
+      --bg: #f7f6f0;
+      --paper: #ffffff;
+      --ink: #171717;
+      --muted: #646862;
+      --line: #d8d3c6;
+      --teal: #0f766e;
+      --copper: #b66a3c;
+      --blue: #43546d;
+      --soft-teal: #edf5f3;
+      --soft-copper: #fbf0e9;
+      --soft-blue: #eef2f7;
+      --shadow: 0 20px 60px rgba(23, 23, 23, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-snap-type: y mandatory;
+      scroll-behavior: smooth;
+      background: var(--bg);
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: Arial, "Tahoma", sans-serif;
+      background:
+        linear-gradient(90deg, rgba(15, 118, 110, 0.08), transparent 18%),
+        var(--bg);
+      line-height: 1.6;
+    }
+
+    .ltr {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+      font-family: Arial, sans-serif;
+    }
+
+    .deck {
+      width: 100%;
+    }
+
+    .slide {
+      height: 100vh;
+      min-height: 640px;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      padding: clamp(24px, 3.6vw, 46px);
+      display: grid;
+      align-items: center;
+      position: relative;
+      border-bottom: 1px solid rgba(216, 211, 198, 0.72);
+      overflow: hidden;
+    }
+
+    .slide::before {
+      content: attr(data-page);
+      position: absolute;
+      top: 24px;
+      left: 34px;
+      color: var(--muted);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .frame {
+      width: min(1120px, 100%);
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      color: var(--teal);
+      font-size: clamp(15px, 1.5vw, 19px);
+      font-weight: 700;
+      margin: 0 0 18px;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin: 0;
+    }
+
+    h1 {
+      font-size: clamp(42px, 6vw, 72px);
+      line-height: 1.05;
+      max-width: 920px;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      font-size: clamp(30px, 4vw, 44px);
+      line-height: 1.15;
+      letter-spacing: 0;
+      max-width: 980px;
+    }
+
+    h3 {
+      font-size: clamp(20px, 2.1vw, 25px);
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: clamp(18px, 1.8vw, 23px);
+      max-width: 980px;
+    }
+
+    .note {
+      margin-top: 24px;
+      color: var(--teal);
+      font-size: clamp(18px, 1.8vw, 22px);
+      font-weight: 700;
+    }
+
+    .grid {
+      display: grid;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .grid.three {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .grid.two {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .card,
+    .row,
+    .callout,
+    .question {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .card {
+      min-height: 118px;
+      padding: 20px;
+      box-shadow: 0 14px 42px rgba(23, 23, 23, 0.07);
+    }
+
+    .card.teal {
+      border-right: 7px solid var(--teal);
+    }
+
+    .card.copper {
+      border-right: 7px solid var(--copper);
+    }
+
+    .card.blue {
+      border-right: 7px solid var(--blue);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+    }
+
+    .card p,
+    .row p,
+    .compact-list li {
+      color: var(--muted);
+      font-size: clamp(16px, 1.5vw, 19px);
+    }
+
+    .rows {
+      display: grid;
+      gap: 12px;
+      margin-top: 26px;
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: minmax(240px, 0.9fr) minmax(220px, 0.8fr) minmax(260px, 1.4fr);
+      align-items: center;
+      gap: 14px;
+      padding: 14px 20px;
+    }
+
+    .row .role {
+      font-size: clamp(18px, 1.8vw, 23px);
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .row .people {
+      font-size: clamp(17px, 1.6vw, 21px);
+      font-weight: 800;
+      color: var(--teal);
+    }
+
+    .row.copper .people {
+      color: var(--copper);
+    }
+
+    .row.blue .people {
+      color: var(--blue);
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+      gap: 24px;
+      align-items: center;
+      margin-top: 28px;
+    }
+
+    .panel {
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+    }
+
+    .panel.teal {
+      background: var(--soft-teal);
+    }
+
+    .panel.copper {
+      background: var(--soft-copper);
+    }
+
+    .panel.blue {
+      background: var(--soft-blue);
+    }
+
+    .compact-list {
+      margin: 0;
+      padding: 0 26px 0 0;
+    }
+
+    .compact-list li {
+      margin: 6px 0;
+    }
+
+    .statement {
+      margin-top: 24px;
+      padding: 16px 22px;
+      background: var(--soft-teal);
+      border: 1px solid rgba(15, 118, 110, 0.22);
+      border-radius: 8px;
+      font-size: clamp(19px, 2vw, 24px);
+      font-weight: 800;
+      color: var(--teal);
+    }
+
+    .table {
+      display: grid;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .table-row {
+      display: grid;
+      grid-template-columns: minmax(260px, 0.8fr) minmax(300px, 1.2fr);
+      gap: 16px;
+      align-items: center;
+      padding: 14px 18px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .table-row strong {
+      font-size: clamp(17px, 1.6vw, 21px);
+    }
+
+    .table-row span {
+      color: var(--muted);
+      font-size: clamp(16px, 1.45vw, 19px);
+    }
+
+    .questions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 26px;
+    }
+
+    .question {
+      padding: 16px;
+      font-size: clamp(18px, 1.8vw, 23px);
+      font-weight: 800;
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+    }
+
+    .rail {
+      position: fixed;
+      top: 50%;
+      left: 18px;
+      transform: translateY(-50%);
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .rail a {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: rgba(23, 23, 23, 0.24);
+      display: block;
+      text-indent: -999px;
+      overflow: hidden;
+    }
+
+    .rail a:hover,
+    .rail a:focus {
+      background: var(--teal);
+      outline: 2px solid rgba(15, 118, 110, 0.22);
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 850px) {
+      .slide {
+        height: auto;
+        min-height: 100svh;
+        overflow: visible;
+        padding: 72px 22px 34px;
+        align-items: start;
+      }
+
+      .slide::before {
+        top: 24px;
+        left: 24px;
+      }
+
+      .grid.three,
+      .grid.two,
+      .split,
+      .questions,
+      .row,
+      .table-row {
+        grid-template-columns: 1fr;
+      }
+
+      .row {
+        gap: 8px;
+      }
+
+      .rail {
+        display: none;
+      }
+    }
+
+    @media print {
+      html {
+        scroll-snap-type: none;
+      }
+
+      .slide {
+        min-height: 100vh;
+        page-break-after: always;
+      }
+
+      .rail {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="rail" aria-label="صفحات العرض">
+    <a href="#s1">1</a><a href="#s2">2</a><a href="#s3">3</a><a href="#s4">4</a><a href="#s5">5</a>
+    <a href="#s6">6</a><a href="#s7">7</a><a href="#s8">8</a><a href="#s9">9</a><a href="#s10">10</a>
+    <a href="#s11">11</a><a href="#s12">12</a><a href="#s13">13</a><a href="#s14">14</a><a href="#s15">15</a>
+    <a href="#s16">16</a><a href="#s17">17</a><a href="#s18">18</a><a href="#s19">19</a><a href="#s20">20</a>
+    <a href="#s21">21</a><a href="#s22">22</a><a href="#s23">23</a><a href="#s24">24</a><a href="#s25">25</a>
+    <a href="#s26">26</a>
+  </nav>
+
+  <main class="deck">
+    <section class="slide" id="s1" data-page="01">
+      <div class="frame">
+        <p class="eyebrow">Marketing Team Operating System</p>
+        <h1>الهيكل التنظيمي لفريق التسويق</h1>
+        <p class="lead">تقسيم الشغل إلى أنظمة وفرق واضحة، مع مسؤوليات وبدائل قابلة للتجربة والتعديل.</p>
+        <p class="note">نسخة داخلية للنقاش</p>
+      </div>
+    </section>
+
+    <section class="slide" id="s2" data-page="02">
+      <div class="frame">
+        <p class="eyebrow">الفكرة الأساسية</p>
+        <h2>ننظم الشغل حول أنظمة واضحة</h2>
+        <p class="lead">بدل ما نبص للفريق كقائمة أشخاص، هنقسم الشغل إلى أنظمة لها مهمة ومخرجات وطريقة متابعة.</p>
+        <div class="grid three">
+          <article class="card teal">
+            <h3><span class="ltr">Growth & Revenue</span></h3>
+            <p><span class="ltr">Media Buyers</span> · <span class="ltr">Product Manager</span></p>
+          </article>
+          <article class="card copper">
+            <h3><span class="ltr">Content and Branding</span></h3>
+            <p><span class="ltr">Media Team</span> · <span class="ltr">Content Team</span></p>
+          </article>
+          <article class="card blue">
+            <h3><span class="ltr">Marketing Operations</span></h3>
+            <p><span class="ltr">Social Media / Traffic</span> · <span class="ltr">Website Admin</span></p>
+          </article>
+        </div>
+        <div class="statement">كل نظام له مهمة واضحة، مخرجات واضحة، أرقام نتابعها، وبدائل لو حصل ضغط أو غياب.</div>
+      </div>
+    </section>
+
+    <section class="slide" id="s3" data-page="03">
+      <div class="frame">
+        <p class="eyebrow">التقسيم في جملة واحدة</p>
+        <h2>كل نوع شغل له مكان واضح</h2>
+        <div class="table">
+          <div class="table-row"><strong><span class="ltr">Growth & Revenue</span></strong><span>تحويل المنتجات والعروض والميزانية إلى مبيعات أو <span class="ltr">Leads</span> بتكلفة مفهومة.</span></div>
+          <div class="table-row"><strong><span class="ltr">Content and Branding</span></strong><span>بناء الرسائل والمحتوى وصورة البراند بطريقة تساعد البيع.</span></div>
+          <div class="table-row"><strong><span class="ltr">Marketing Operations</span></strong><span>تنظيم حركة الشغل: مهام، نشر، موقع، كتالوج، وتقرير.</span></div>
+        </div>
+        <p class="note">الفكرة مش تقسيم ناس ضد ناس، الفكرة إن كل نوع شغل يبقى له مكان وطريقة متابعة واضحة.</p>
+      </div>
+    </section>
+
+    <section class="slide" id="s4" data-page="04">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Growth & Revenue</span></p>
+        <h2><span class="ltr">Growth</span> يحول المنتجات والعروض إلى أرقام</h2>
+        <div class="split">
+          <div>
+            <p class="lead">تحويل العروض والمنتجات والميزانيات إلى نتائج قابلة للقياس.</p>
+            <ul class="compact-list">
+              <li>تشغيل الحملات المدفوعة</li>
+              <li>متابعة <span class="ltr">ROAS</span> و<span class="ltr">CAC</span> و<span class="ltr">CPL</span> والتحويلات</li>
+              <li>اختبار عروض ورسائل وكرييتف</li>
+              <li>متابعة الفانل من الإعلان إلى الطلب أو <span class="ltr">Lead</span></li>
+              <li>ربط نتائج الإعلانات بواقع البيع والمخزون والعائد</li>
+            </ul>
+          </div>
+          <aside class="panel teal">
+            <h3>مكونات النظام</h3>
+            <p class="lead"><span class="ltr">Media Buyers</span>: خالد · شروق مختار</p>
+            <p class="lead"><span class="ltr">Product Manager</span>: حمزة</p>
+          </aside>
+        </div>
+        <div class="statement">المخرج المطلوب: حملات شغالة، أرقام مفهومة، وقرارات أسرع.</div>
+      </div>
+    </section>
+
+    <section class="slide" id="s5" data-page="05">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Growth & Revenue</span></p>
+        <h2><span class="ltr">Media Buyers</span> و<span class="ltr">Product Manager</span> يشتغلوا كحلقة واحدة</h2>
+        <div class="rows">
+          <div class="row">
+            <div class="role"><span class="ltr">Media Buyers</span></div>
+            <div class="people">خالد · شروق مختار</div>
+            <p>تشغيل الحملات، متابعة الأرقام، إيقاف الخاسر، واختبار الرسائل والكرييتف.</p>
+          </div>
+          <div class="row copper">
+            <div class="role"><span class="ltr">Product Manager</span></div>
+            <div class="people">حمزة</div>
+            <p>تحديد المنتج، السعر، العرض، المخزون، وتارجت الأوردرات.</p>
+          </div>
+        </div>
+        <div class="statement">حمزة يوضح ماذا نبيع وبأي أولوية، والـ <span class="ltr">Media Buyers</span> يحولوا ده إلى حملات واختبارات.</div>
+      </div>
+    </section>
+
+    <section class="slide" id="s6" data-page="06">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Growth & Revenue</span></p>
+        <h2>تنفيذ <span class="ltr">Growth</span> يعتمد على قرارات يومية واضحة</h2>
+        <div class="grid three">
+          <article class="card teal"><h3>خالد</h3><p><span class="ltr">Media Buyer</span></p></article>
+          <article class="card teal"><h3>شروق مختار</h3><p><span class="ltr">Media Buyer</span></p></article>
+          <article class="card copper"><h3>حمزة</h3><p><span class="ltr">Product Manager</span></p></article>
+        </div>
+        <div class="split">
+          <div class="panel teal">
+            <h3>المطلوب من النظام</h3>
+            <ul class="compact-list">
+              <li>أرقام واضحة</li>
+              <li>قرارات يومية مبنية على قواعد</li>
+              <li>تصعيد سريع عند وجود مشكلة في المنتج أو العرض أو القياس</li>
+              <li>تسليم أرقام مختصرة للتقرير الأسبوعي</li>
+            </ul>
+          </div>
+          <p class="lead">في الوضع ده، الـ <span class="ltr">Growth</span> مش عبء على شخص واحد. هو حركة يومية مشتركة بين المنتج، الحملات، والنتيجة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="s7" data-page="07">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Content and Branding</span></p>
+        <h2><span class="ltr">Content and Branding</span> يحافظ على الصورة ويساعد البيع</h2>
+        <p class="lead">إنتاج محتوى يساعد البيع ويبني الثقة ويحافظ على هوية كل براند.</p>
+        <div class="grid two">
+          <article class="card copper">
+            <h3><span class="ltr">Media Team</span></h3>
+            <p>إنتاج وتصوير ومونتاج الأصول المطلوبة للمحتوى والإعلانات.</p>
+          </article>
+          <article class="card copper">
+            <h3><span class="ltr">Content Team</span></h3>
+            <p>أفكار ورسائل ومحتوى يشرح ويقنع العميل.</p>
+          </article>
+        </div>
+        <div class="statement">المخرج المطلوب: محتوى جاهز في معاده، مقنع للعميل المناسب، ومتسق مع كل براند.</div>
+      </div>
+    </section>
+
+    <section class="slide" id="s8" data-page="08">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Content and Branding</span></p>
+        <h2><span class="ltr">Media Team</span> يجهز الأصول البصرية</h2>
+        <div class="rows">
+          <div class="row copper"><div class="role"><span class="ltr">Editor - Team Leader</span></div><div class="people">مصطفى اسامه</div><p>تشغيل خط الإنتاج البصري، مراجعة الجودة، ومونتاج الإعلانات والفيديوهات.</p></div>
+          <div class="row copper"><div class="role"><span class="ltr">Editor</span></div><div class="people">مصطفى شريف</div><p>مونتاج الفيديو وتجهيز المقاسات المطلوبة للمنصات.</p></div>
+          <div class="row copper"><div class="role"><span class="ltr">Photographer</span></div><div class="people">شمس</div><p>تصوير المنتجات والفيديوهات المطلوبة للمحتوى والحملات.</p></div>
+        </div>
+        <p class="note">المطلوب: صور وفيديوهات جاهزة في معادها وبجودة مناسبة للاستخدام في الإعلانات والمحتوى.</p>
+      </div>
+    </section>
+
+    <section class="slide" id="s9" data-page="09">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Content and Branding</span></p>
+        <h2><span class="ltr">Content Team</span> يحول المنتج إلى رسالة</h2>
+        <div class="rows">
+          <div class="row copper"><div class="role"><span class="ltr">Content Creator - Team Leader</span></div><div class="people">شروق شمس</div><p>أفكار المحتوى، الرسائل، الزوايا، ومتابعة خروج المحتوى بصورة متسقة.</p></div>
+          <div class="row copper"><div class="role"><span class="ltr">Content Creator</span></div><div class="people">احمد حسام</div><p>تنفيذ أفكار المحتوى والريلز والمحتوى السريع حسب الأولويات.</p></div>
+        </div>
+        <div class="split">
+          <ul class="compact-list">
+            <li>أفكار المحتوى</li>
+            <li>كتابة الكابشن والاسكريبتات</li>
+            <li>صياغة الرسائل والزوايا</li>
+            <li>تجهيز محتوى مناسب للنشر والإعلانات</li>
+            <li>متابعة التأثير مع <span class="ltr">Growth</span></li>
+          </ul>
+          <p class="lead">ده توضيح لمكان الفريق داخل الحركة، مش <span class="ltr">Job Description</span> تفصيلي.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="s10" data-page="10">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Marketing Operations</span></p>
+        <h2><span class="ltr">Marketing Operations</span> يمنع الشغل من التوهان</h2>
+        <p class="lead">تخلي الشغل يتحرك من غير فوضى، وكل مهمة لها صاحب ومعاد وحالة واضحة.</p>
+        <ul class="compact-list">
+          <li><span class="ltr">Product Listing system</span> و<span class="ltr">Shopify</span></li>
+          <li>التأكد من وضوح كل المهام</li>
+          <li>متابعة المهام والمواعيد</li>
+          <li>النشر والجدولة على السوشيال</li>
+          <li>تصميم وتهيئة الموقع</li>
+          <li>تجميع التقرير الأسبوعي</li>
+        </ul>
+        <div class="statement">المخرج المطلوب: كل مهمة لها صاحب، معاد، حالة واضحة، وتسليم معروف.</div>
+      </div>
+    </section>
+
+    <section class="slide" id="s11" data-page="11">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Marketing Operations</span></p>
+        <h2><span class="ltr">Operations</span> يملك حركة المهام والموقع</h2>
+        <div class="rows">
+          <div class="row blue"><div class="role"><span class="ltr">Social Media Specialist and Traffic Manager</span></div><div class="people">سارة</div><p>النشر والجدولة، متابعة حركة المهام، استقبال الـ <span class="ltr">Briefs</span>، وتجميع التقرير.</p></div>
+          <div class="row blue"><div class="role"><span class="ltr">Website Admin</span></div><div class="people">فريدة</div><p>الموقع، <span class="ltr">Shopify</span>، <span class="ltr">Product Listing</span>، صفحات المنتجات، وتحديثات الموقع.</p></div>
+        </div>
+        <div class="statement">أي طلب جديد يدخل من نظام المهام على السيستم، مش من خلال تكليف مباشر لشخص.</div>
+      </div>
+    </section>
+
+    <section class="slide" id="s12" data-page="12">
+      <div class="frame">
+        <p class="eyebrow">أنظمة داعمة للفريق كله</p>
+        <h2>فيه أنظمة أخرى محمود شغال عليها كمدير للتسويق</h2>
+        <p class="lead">الأنظمة دي مش بديل عن الفرق اليومية، لكنها بتخلي الفريق يفهم الاتجاه، يشتغل بأقل مجهود روتيني، ويتابع الشغل بطريقة أوضح.</p>
+        <div class="grid three">
+          <article class="card teal">
+            <h3><span class="ltr">Strategy and Planning</span></h3>
+            <p>توضيح الاستراتيجية والتخطيط في كل مرحلة.</p>
+          </article>
+          <article class="card copper">
+            <h3><span class="ltr">Automation</span></h3>
+            <p>تقليل الشغل الروتيني وأتمتة أي عمل ممكن بالكود أو الذكاء الاصطناعي.</p>
+          </article>
+          <article class="card blue">
+            <h3><span class="ltr">Management</span></h3>
+            <p>تنظيم الشغل عبر نظام <span class="ltr">Tasks</span> على السيستم، وتعليم الفريق المتابعة وتحقيق الأهداف.</p>
+          </article>
+        </div>
+        <div class="statement">دور الأنظمة دي إنها ترفع وضوح واتساق وسرعة الفريق، مش إنها تزود تعقيد على الشغل.</div>
+      </div>
+    </section>
+
+    <section class="slide" id="s13" data-page="13">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Strategy and Planning</span></p>
+        <h2>الاستراتيجية والتخطيط مسؤولية مستمرة</h2>
+        <p class="lead">الهدف الأساسي هنا إن محمود يوضح للناس طول الوقت إحنا رايحين فين، وليه، وإزاي كل مرحلة مرتبطة باللي بعدها.</p>
+        <div class="split">
+          <ul class="compact-list">
+            <li>توضيح اتجاه التسويق والفريق</li>
+            <li>ترجمة أهداف الشركة إلى أولويات تسويق واضحة</li>
+            <li>تحديد ما الذي نركز عليه الآن وما الذي نؤجله</li>
+            <li>ربط المحتوى، الحملات، المنتج، والعمليات بخطة واحدة</li>
+            <li>مراجعة الخطة مع الأرقام والواقع بشكل مستمر</li>
+          </ul>
+          <aside class="panel teal">
+            <h3>المخرج المطلوب</h3>
+            <p class="lead">كل شخص يعرف سبب الشغل، أولويته، وعلاقته بالهدف الأكبر.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="s14" data-page="14">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Automation</span></p>
+        <h2>الأتمتة هدفها تخفيف العبء الروتيني عن الفريق</h2>
+        <p class="lead">أي عمل متكرر ممكن يتعمل بالكود أو الذكاء الاصطناعي، الأفضل يتحول لنظام يوفر وقت الفريق ويقلل الأخطاء اليدوية.</p>
+        <div class="grid three">
+          <article class="card teal">
+            <h3><span class="ltr">Meta - TikTok Ads</span></h3>
+            <p>الإعلانات بتوصل تلقائيًا للسيستم، وبيتم احتساب الـ <span class="ltr">Metrics</span> المطلوبة بدل شغل الشيتات اليدوي.</p>
+          </article>
+          <article class="card copper">
+            <h3><span class="ltr">Device Target Sheet</span></h3>
+            <p>النظام يعرف الموبايلات الجديدة على <span class="ltr">GSM Arena</span> ويحدث عدد الـ <span class="ltr">Target Audience</span> تلقائيًا لكل جهاز.</p>
+          </article>
+          <article class="card blue">
+            <h3><span class="ltr">Shopify Orders</span></h3>
+            <p>أي أوردر على <span class="ltr">Shopify</span> بينتقل تلقائيًا للسيستم بدل النقل اليدوي.</p>
+          </article>
+        </div>
+        <div class="statement">مثال واضح: شغل كان بياخد حوالي ساعتين عشان يتعمل مرة واحدة في اليوم، بقى يتحرك تلقائيًا.</div>
+      </div>
+    </section>
+
+    <section class="slide" id="s15" data-page="15">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Tasks System</span> · <span class="ltr">Management</span></p>
+        <h2>نظام المهام مش قائمة شغل — ده طريقة تشغيل الفريق</h2>
+        <p class="lead">بنبني على السيستم موديول <span class="ltr">Tasks</span>: كل طلب تسويقي يتحول لمهمة لها صاحب، حالة، معاد، مسار بين الأقسام، وسجل وقت وملاحظات.</p>
+        <div class="grid three">
+          <article class="card teal">
+            <h3>وضوح</h3>
+            <p>مفيش شغل معلّق في واتساب أو ذاكرة شخص — كل حاجة داخل السيستم.</p>
+          </article>
+          <article class="card copper">
+            <h3>مسار</h3>
+            <p>المهمة تمشي بين الأقسام بالترتيب: محتوى، ميديا، عمليات… مش الكل يشتغل في نفس الوقت عشوائي.</p>
+          </article>
+          <article class="card blue">
+            <h3>قياس</h3>
+            <p>نبدأ ونوقف المؤقت على الشغل — نعرف مين اشتغل، على إيه، وقتاً قد إيه.</p>
+          </article>
+        </div>
+        <div class="statement">الفلسفة: الشغل يدخل من مكان واحد، يتتابع بوضوح، ويتقاس — مش يتنسى.</div>
+      </div>
+    </section>
+
+    <section class="slide" id="s16" data-page="16">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Tasks</span> · <span class="ltr">You</span></p>
+        <h2>صفحة <span class="ltr">You</span> — لوحتك الشخصية</h2>
+        <p class="lead">دي أول حاجة تفتحها كل يوم: مش اللوحة العامة، لكن «إيه المطلوب مني أنا؟»</p>
+        <div class="split">
+          <ul class="compact-list">
+            <li>المهام المعينة ليك مباشرة</li>
+            <li>المهام اللي قسمك شريك فيها</li>
+            <li>ملخص سريع: كام مهمة نشطة، وقت شغل اليوم، إشارات <span class="ltr">@mention</span></li>
+            <li>تبدأ وتنهي شغلك (مؤقت) من نفس المكان</li>
+            <li>ملاحظات سريعة وتركيز على أول مهمة مفتوحة</li>
+          </ul>
+          <aside class="panel teal">
+            <h3>للمين؟</h3>
+            <p class="lead">كل عضو في الفريق — كرييتور، مونتير، أوبريشنز، باير… كل واحد يشوف شغله قبل شغل الناس التانية.</p>
+          </aside>
+        </div>
+        <p class="note">لو مش لاقي حاجة على <span class="ltr">You</span>، يبقى مفيش تكليف واضح ليك — مش مشكلة في المتابعة.</p>
+      </div>
+    </section>
+
+    <section class="slide" id="s17" data-page="17">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Tasks</span> · <span class="ltr">Departments</span></p>
+        <h2>عرض <span class="ltr">Departments</span> — الشغل حسب القسم</h2>
+        <p class="lead">نفس المهام، لكن منظمة حسب أقسام التسويق: كل قسم يشوف عموده ويرتب أولوياته.</p>
+        <div class="grid two">
+          <article class="card copper">
+            <h3>إزاي بيشتغل؟</h3>
+            <p>كل مهمة فيها خطوات لأقسام مختلفة. القسم يشوف مهامه، يغيّر حالتها، ويبدأ مؤقت الشغل لما يبدأ التنفيذ.</p>
+          </article>
+          <article class="card blue">
+            <h3>الترتيب مهم</h3>
+            <p>المرحلة اللي بعدها ما تتفتحش قبل ما اللي قبلها تخلص — مثلاً الميديا ما تبدأش قبل ما المحتوى يجهّز الـ <span class="ltr">Brief</span>.</p>
+          </article>
+        </div>
+        <div class="statement">ده عرض لقادة الأقسام والتنسيق: مين عليه الدور دلوقتي؟ ومين مستني؟</div>
+      </div>
+    </section>
+
+    <section class="slide" id="s18" data-page="18">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Tasks</span> · <span class="ltr">Template</span></p>
+        <h2><span class="ltr">Template</span> — لما الشغل بيتكرر بنفس الخطوات</h2>
+        <p class="lead">قالب جاهز يحدد مسار المهمة مسبقاً: أي أقسام تشتغل، وبأي ترتيب.</p>
+        <div class="split">
+          <div class="panel copper">
+            <h3>مثال تسويقي</h3>
+            <p class="lead">حملة منتج جديدة: محتوى → تصوير/مونتاج → إطلاق حملة → نشر وموقع.</p>
+          </div>
+          <ul class="compact-list">
+            <li>نوحّد الجودة — مفيش خطوة تتنسى</li>
+            <li>نوفر وقت الإعداد — اختار القالب وابدأ</li>
+            <li>نربطه بجداول تكرار (<span class="ltr">Recurring</span>) للشغل الدوري</li>
+          </ul>
+        </div>
+        <p class="note">استخدم <span class="ltr">Template</span> للأنماط المعروفة: ريلز أسبوعي، تحديث كتالوج، حملة موسمية…</p>
+      </div>
+    </section>
+
+    <section class="slide" id="s19" data-page="19">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Tasks</span> · <span class="ltr">Flow</span></p>
+        <h2><span class="ltr">Flow</span> — مسار مخصص لمهمة واحدة</h2>
+        <p class="lead">لما المهمة مختلفة أو مرة واحدة: نختار الأقسام والترتيب يدوي بدل قالب جاهز.</p>
+        <div class="grid two">
+          <article class="card teal">
+            <h3>متى نستخدمه؟</h3>
+            <p>تجربة جديدة، حملة استثنائية، طلب من الإدارة بخطوات غير معتادة.</p>
+          </article>
+          <article class="card blue">
+            <h3>الفرق عن <span class="ltr">Template</span></h3>
+            <p><span class="ltr">Template</span> = مسار محفوظ يتكرر. <span class="ltr">Flow</span> = مسار مؤقت تبنيه للمهمة دي بس.</p>
+          </article>
+        </div>
+        <div class="statement">لو المسار نجح واتكرر — نحوله لـ <span class="ltr">Template</span> للمرة الجاية.</div>
+      </div>
+    </section>
+
+    <section class="slide" id="s20" data-page="20">
+      <div class="frame">
+        <p class="eyebrow"><span class="ltr">Tasks</span> · باقي العروض</p>
+        <h2>لوحات إضافية وطرق إنشاء المهمة</h2>
+        <div class="table">
+          <div class="table-row"><strong><span class="ltr">Kanban</span></strong><span>المهام حسب الحالة: نشطة، مكتملة، مؤرشفة… مناسب للمتابعة العامة.</span></div>
+          <div class="table-row"><strong><span class="ltr">Table</span></strong><span>جدول تفصيلي للمتابعة الإدارية والتعديل السريع.</span></div>
+          <div class="table-row"><strong>تكليف مباشر</strong><span>مهمة لشخص أو أكتر بدون مسار أقسام — للشغل البسيط والسريع.</span></div>
+        </div>
+        <p class="note">أي طلب جديد يدخل من نظام المهام — مش تكليف شفهي. الـ <span class="ltr">Brief</span> والتفاصيل جوه المهمة.</p>
+      </div>
+    </section>
+
+    <section class="slide" id="s21" data-page="21">
+      <div class="frame">
+        <p class="eyebrow">البدائل</p>
+        <h2>البدائل هدفها استمرار الشغل</h2>
+        <p class="lead">الهدف من البدائل مش إن كل شخص يعمل شغل كل الناس.</p>
+        <div class="grid two">
+          <article class="card teal"><h3>غياب شخص</h3><p>الشغل مايقفش بسبب غياب فرد واحد.</p></article>
+          <article class="card copper"><h3>ضغط زائد</h3><p>يبقى فيه دعم معروف قبل ما التسليم يتأخر.</p></article>
+          <article class="card blue"><h3>مهمة حرجة</h3><p>نعرف مين يتدخل ومتى.</p></article>
+          <article class="card teal"><h3>معرفة محصورة</h3><p>نوثقها وننقل جزء منها تدريجيًا.</p></article>
+        </div>
+        <p class="note">البديل هو ضمان استمرارية، مش تغيير دائم في الدور.</p>
+      </div>
+    </section>
+
+    <section class="slide" id="s22" data-page="22">
+      <div class="frame">
+        <p class="eyebrow">قواعد التشغيل</p>
+        <h2>قواعد تشغيل بسيطة ومهمة</h2>
+        <ul class="compact-list">
+          <li>مفيش شغل بدون <span class="ltr">Brief</span> واضح داخل المهمة</li>
+          <li>مفيش مهمة بدون صاحب ومعاد على السيستم</li>
+          <li>الطلبات تدخل من نظام <span class="ltr">Tasks</span> — <span class="ltr">Template</span> أو <span class="ltr">Flow</span></li>
+          <li>كل شخص يتابع شغله من <span class="ltr">You</span> قبل أي حاجة تانية</li>
+          <li>الأولويات تتراجع أسبوعيًا</li>
+          <li>أي مشكلة تعطل البيع أو التسليم تتصعد بدري</li>
+        </ul>
+        <div class="statement">القواعد دي هدفها تسهيل الشغل، مش تعقيده.</div>
+      </div>
+    </section>
+
+    <section class="slide" id="s23" data-page="23">
+      <div class="frame">
+        <p class="eyebrow">من الأسبوع القادم</p>
+        <h2>الأسبوع القادم يبدأ بطريقة أوضح</h2>
+        <ul class="compact-list">
+          <li>كل شخص يعرف النظام الأساسي اللي شغله داخله</li>
+          <li>الطلبات الجديدة تدخل كمهام على السيستم</li>
+          <li>كل واحد يفتح <span class="ltr">You</span> ويعرف المطلوب منه</li>
+          <li>كل مهمة يبقى لها <span class="ltr">Brief</span> وصاحب ومعاد</li>
+          <li>التقرير الأسبوعي يبقى مصدر واحد للأرقام</li>
+          <li>نبدأ بقوالب (<span class="ltr">Template</span>) للشغل المتكرر</li>
+        </ul>
+        <p class="note">مش مطلوب الكمال من أول أسبوع. المطلوب إننا نبدأ بنفس الطريقة ونحسنها.</p>
+      </div>
+    </section>
+
+    <section class="slide" id="s24" data-page="24">
+      <div class="frame">
+        <p class="eyebrow">نطاق التجربة</p>
+        <h2>الهيكلة دي قابلة للتجربة والتعديل</h2>
+        <ul class="compact-list">
+          <li>مش هنحول العرض ده لعقد ثابت</li>
+          <li>مش هنقفل الأدوار بشكل نهائي</li>
+          <li>مش هنقيس الناس بدرجات أو مسميات كبيرة</li>
+          <li>مش هندخل في <span class="ltr">Job Descriptions</span> طويلة</li>
+          <li>مش هنمنع التغيير لو الواقع أثبت إن في طريقة أفضل</li>
+        </ul>
+        <div class="statement">ده نظام تشغيل قابل للتجربة، مش نهاية التطوير.</div>
+      </div>
+    </section>
+
+    <section class="slide" id="s25" data-page="25">
+      <div class="frame">
+        <p class="eyebrow">المراجعة</p>
+        <h2>هنراجع النظام بعد فترة تشغيل قصيرة</h2>
+        <div class="questions">
+          <div class="question">هل الطلبات بقت أوضح؟</div>
+          <div class="question">هل التسليمات بقت أسرع؟</div>
+          <div class="question">هل الأرقام بتوصل في معادها؟</div>
+          <div class="question">هل في شخص عليه ضغط زائد؟</div>
+          <div class="question">هل في بديل مش جاهز؟</div>
+          <div class="question">هل تقسيم البراندات محتاج تعديل؟</div>
+        </div>
+        <p class="note">المراجعة هدفها تحسين النظام، مش تثبيت أخطاء.</p>
+      </div>
+    </section>
+
+    <section class="slide" id="s26" data-page="26">
+      <div class="frame">
+        <p class="eyebrow">الخلاصة</p>
+        <h2>نخلي التسويق يشتغل كنظام واضح، مش كمجموعة طلبات متفرقة.</h2>
+        <div class="split">
+          <ul class="compact-list">
+            <li>كل شخص يعرف دوره في حركة الشغل</li>
+            <li>كل طلب يدخل كمهمة على السيستم</li>
+            <li>كل تسليم له صاحب ومعاد وحالة</li>
+            <li>كل وظيفة حرجة لها بديل</li>
+            <li>نشتغل من <span class="ltr">You</span> ونتابع من <span class="ltr">Departments</span></li>
+          </ul>
+          <aside class="panel teal">
+            <h3>دي بداية تنظيم، وليست نهاية التطوير.</h3>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

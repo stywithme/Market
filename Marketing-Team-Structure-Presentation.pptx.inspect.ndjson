@@ -1,0 +1,251 @@
+{"kind":"deck","id":"pr/poasfi","name":"Deck"}
+{"kind":"layout","layoutId":"3974a65b-d0b5-4676-a796-9cd78cc99770","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"e026f6d8-8107-4cb3-8acd-6b6532d732e5","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/8uphve","slide":1,"title":"الهيكل التنظيمي","textShapes":3}
+{"kind":"shape","id":"sh/gn29gr2p","slide":1,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/n29gr2p8","slide":1,"text":"الهيكل التنظيمي\nلفريق التسويق","textPreview":"الهيكل التنظيمي | لفريق التسويق","textChars":29,"textLines":2,"bbox":[140,178,960,160]}
+{"kind":"textbox","id":"sh/yhgn29gr","slide":1,"text":"تقسيم الشغل إلى أنظمة وفرق واضحة، مع مسؤوليات وبدائل قابلة للتجربة والتعديل.","textPreview":"تقسيم الشغل إلى أنظمة وفرق واضحة، مع مسؤوليات وبدائل قابلة للتجربة والتعديل.","textChars":76,"textLines":1,"bbox":[230,374,870,86]}
+{"kind":"textbox","id":"sh/5wjudg7a","slide":1,"text":"نسخة داخلية للنقاش","textPreview":"نسخة داخلية للنقاش","textChars":18,"textLines":1,"bbox":[230,520,870,36]}
+{"kind":"notes","id":"nt/8uphve","slide":1,"text":""}
+{"kind":"slide","id":"sl/p2ksuk","slide":2,"title":"Marketing Team Operating System","textShapes":14}
+{"kind":"textbox","id":"sh/a9w3m94f","slide":2,"text":"Marketing Team Operating System","textPreview":"Marketing Team Operating System","textChars":31,"textLines":1,"bbox":[72,28,420,24]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1120,28,88,24]}
+{"kind":"shape","id":"sh/sfil0rqd","slide":2,"bbox":[72,55,1136,1.5]}
+{"kind":"textbox","id":"sh/z61032ls","slide":2,"text":"الفكرة: ننظم الشغل حول أنظمة واضحة","textPreview":"الفكرة: ننظم الشغل حول أنظمة واضحة","textChars":34,"textLines":1,"bbox":[72,78,1136,54]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":2,"text":"بدل ما نبص للفريق كقائمة أشخاص، هنقسم الشغل إلى أنظمة وفرق لها مهمة ومخرجات وطريقة متابعة.","textPreview":"بدل ما نبص للفريق كقائمة أشخاص، هنقسم الشغل إلى أنظمة وفرق لها مهمة ومخرجات وطريقة متابعة.","textChars":90,"textLines":1,"bbox":[175,150,930,72]}
+{"kind":"shape","id":"sh/hcrmhk3q","slide":2,"bbox":[145,255,990,82]}
+{"kind":"shape","id":"sh/orytsvu9","slide":2,"bbox":[1120,267,5,58]}
+{"kind":"textbox","id":"sh/zed8v6ps","slide":2,"text":"Growth & Revenue","textPreview":"Growth & Revenue","textChars":16,"textLines":1,"bbox":[820,271,270,28]}
+{"kind":"textbox","id":"sh/6xkf6dcb","slide":2,"text":"Media Buyers · Product Manager","textPreview":"Media Buyers · Product Manager","textChars":30,"textLines":1,"bbox":[482,272,300,28]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":2,"text":"تحويل المنتجات والعروض والميزانية إلى أرقام","textPreview":"تحويل المنتجات والعروض والميزانية إلى أرقام","textChars":43,"textLines":1,"bbox":[180,273,270,42]}
+{"kind":"shape","id":"sh/1gvy90je","slide":2,"bbox":[145,360,990,82]}
+{"kind":"shape","id":"sh/qtcj6tov","slide":2,"bbox":[1120,372,5,58]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":2,"text":"Content and Branding","textPreview":"Content and Branding","textChars":20,"textLines":1,"bbox":[820,376,270,28]}
+{"kind":"textbox","id":"sh/87ed8bat","slide":2,"text":"Media Team · Content Team","textPreview":"Media Team · Content Team","textChars":25,"textLines":1,"bbox":[482,377,300,28]}
+{"kind":"textbox","id":"sh/xs72x4na","slide":2,"text":"بناء الرسائل والمحتوى وصورة البراند","textPreview":"بناء الرسائل والمحتوى وصورة البراند","textChars":35,"textLines":1,"bbox":[180,378,270,42]}
+{"kind":"shape","id":"sh/q1orytsv","slide":2,"bbox":[145,465,990,82]}
+{"kind":"shape","id":"sh/fmlkjm1c","slide":2,"bbox":[1120,477,5,58]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":2,"text":"Marketing Operations","textPreview":"Marketing Operations","textChars":20,"textLines":1,"bbox":[820,481,270,28]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":2,"text":"Social Media / Traffic · Website Admin","textPreview":"Social Media / Traffic · Website Admin","textChars":38,"textLines":1,"bbox":[482,482,300,28]}
+{"kind":"textbox","id":"sh/hgn29gr2","slide":2,"text":"تنظيم المهام والنشر والموقع والتقرير","textPreview":"تنظيم المهام والنشر والموقع والتقرير","textChars":36,"textLines":1,"bbox":[180,483,270,42]}
+{"kind":"textbox","id":"sh/svu9knih","slide":2,"text":"كل نظام له مهمة واضحة، مخرجات واضحة، أرقام نتابعها، وبدائل لو حصل ضغط أو غياب.","textPreview":"كل نظام له مهمة واضحة، مخرجات واضحة، أرقام نتابعها، وبدائل لو حصل ضغط أو غياب.","textChars":78,"textLines":1,"bbox":[190,585,900,40]}
+{"kind":"notes","id":"nt/p2ksuk","slide":2,"text":""}
+{"kind":"slide","id":"sl/j60w12","slide":3,"title":"Marketing Team Operating System","textShapes":13}
+{"kind":"textbox","id":"sh/oj2t83it","slide":3,"text":"Marketing Team Operating System","textPreview":"Marketing Team Operating System","textChars":31,"textLines":1,"bbox":[72,28,420,24]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1120,28,88,24]}
+{"kind":"shape","id":"sh/6dcbulwv","slide":3,"bbox":[72,55,1136,1.5]}
+{"kind":"textbox","id":"sh/dsji5sne","slide":3,"text":"التقسيم في جملة واحدة","textPreview":"التقسيم في جملة واحدة","textChars":21,"textLines":1,"bbox":[72,78,1136,54]}
+{"kind":"shape","id":"sh/o7qpg3ex","slide":3,"bbox":[72,158,1136,72]}
+{"kind":"shape","id":"sh/vmtwra5g","slide":3,"bbox":[1200,168,4,52]}
+{"kind":"textbox","id":"sh/61032lsz","slide":3,"text":"Growth & Revenue","textPreview":"Growth & Revenue","textChars":16,"textLines":1,"bbox":[900,176,280,32]}
+{"kind":"textbox","id":"sh/dg7adsji","slide":3,"text":"مبيعات وأرقام","textPreview":"مبيعات وأرقام","textChars":13,"textLines":1,"bbox":[620,176,250,32]}
+{"kind":"textbox","id":"sh/ovahoza1","slide":3,"text":"تحويل المنتجات والعروض والميزانية إلى مبيعات أو Leads بتكلفة مفهومة.","textPreview":"تحويل المنتجات والعروض والميزانية إلى مبيعات أو Leads بتكلفة مفهومة.","textChars":68,"textLines":1,"bbox":[105,174,485,44]}
+{"kind":"shape","id":"sh/mtwra5gb","slide":3,"bbox":[72,244,1136,72]}
+{"kind":"shape","id":"sh/fepkzupw","slide":3,"bbox":[1200,254,4,52]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":3,"text":"Content and Branding","textPreview":"Content and Branding","textChars":20,"textLines":1,"bbox":[900,262,280,32]}
+{"kind":"textbox","id":"sh/xkf6dcbu","slide":3,"text":"محتوى وهوية","textPreview":"محتوى وهوية","textChars":11,"textLines":1,"bbox":[620,262,250,32]}
+{"kind":"textbox","id":"sh/mlkjm1cf","slide":3,"text":"إنتاج محتوى يحافظ على صورة البراند ويساعد البيع.","textPreview":"إنتاج محتوى يحافظ على صورة البراند ويساعد البيع.","textChars":48,"textLines":1,"bbox":[105,260,485,44]}
+{"kind":"shape","id":"sh/f6dcbulw","slide":3,"bbox":[72,330,1136,72]}
+{"kind":"shape","id":"sh/4r65wjud","slide":3,"bbox":[1200,340,4,52]}
+{"kind":"textbox","id":"sh/xc3ylc7u","slide":3,"text":"Marketing Operations","textPreview":"Marketing Operations","textChars":20,"textLines":1,"bbox":[900,348,280,32]}
+{"kind":"textbox","id":"sh/m94fu18j","slide":3,"text":"تشغيل وتنظيم","textPreview":"تشغيل وتنظيم","textChars":12,"textLines":1,"bbox":[620,348,250,32]}
+{"kind":"textbox","id":"sh/fu18jqh0","slide":3,"text":"تنظيم حركة الشغل: مهام، نشر، موقع، كتالوج، وتقرير.","textPreview":"تنظيم حركة الشغل: مهام، نشر، موقع، كتالوج، وتقرير.","textChars":50,"textLines":1,"bbox":[105,346,485,44]}
+{"kind":"textbox","id":"sh/7qpg3ex0","slide":3,"text":"الفكرة مش تقسيم ناس ضد ناس، الفكرة إن كل نوع شغل يبقى له مكان واضح وطريقة متابعة واضحة.","textPreview":"الفكرة مش تقسيم ناس ضد ناس، الفكرة إن كل نوع شغل يبقى له مكان واضح وطريقة متابعة واضحة.","textChars":87,"textLines":1,"bbox":[150,500,980,64]}
+{"kind":"notes","id":"nt/j60w12","slide":3,"text":""}
+{"kind":"slide","id":"sl/kk21vc","slide":4,"title":"Growth & Revenue","textShapes":9}
+{"kind":"textbox","id":"sh/ed8bat47","slide":4,"text":"Growth & Revenue","textPreview":"Growth & Revenue","textChars":16,"textLines":1,"bbox":[72,28,420,24]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1120,28,88,24]}
+{"kind":"shape","id":"sh/wfyxobm5","slide":4,"bbox":[72,55,1136,1.5]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":4,"text":"Growth يحول المنتجات والعروض إلى أرقام","textPreview":"Growth يحول المنتجات والعروض إلى أرقام","textChars":38,"textLines":1,"bbox":[72,78,1136,54]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":4,"text":"مهمة النظام","textPreview":"مهمة النظام","textChars":11,"textLines":1,"bbox":[928,150,230,32]}
+{"kind":"textbox","id":"sh/lc7u54zi","slide":4,"text":"تحويل العروض والمنتجات والميزانيات إلى نتائج قابلة للقياس.","textPreview":"تحويل العروض والمنتجات والميزانيات إلى نتائج قابلة للقياس.","textChars":58,"textLines":1,"bbox":[445,190,710,52]}
+{"kind":"shape","id":"sh/wra5gbq1","slide":4,"bbox":[790,292,330,178]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":4,"text":"مكونات النظام","textPreview":"مكونات النظام","textChars":13,"textLines":1,"bbox":[812,312,286,34]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":4,"text":"Media Buyers: خالد · شروق مختار\nProduct Manager: حمزة","textPreview":"Media Buyers: خالد · شروق مختار | Product Manager: حمزة","textChars":53,"textLines":2,"bbox":[812,354,286,100]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":4,"text":"• تشغيل الحملات المدفوعة\n• متابعة ROAS وCAC وCPL والتحويلات\n• اختبار عروض ورسائل وكرييتف\n• متابعة الفانل من الإعلان إلى الطلب أو الـ Lead\n• ربط نتائج الإعلانات بواقع البيع والمخزون والعائد","textPreview":"• تشغيل الحملات المدفوعة | • متابعة ROAS وCAC وCPL والتحويلات | • اختبار عروض ورسائل وكرييتف | • متابعة الفانل من الإعلان إلى الطلب أو ال...","textChars":188,"textLines":5,"bbox":[145,285,560,230]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":4,"text":"المخرج المطلوب: حملات شغالة، أرقام مفهومة، وقرارات أسرع.","textPreview":"المخرج المطلوب: حملات شغالة، أرقام مفهومة، وقرارات أسرع.","textChars":56,"textLines":1,"bbox":[145,565,975,40]}
+{"kind":"notes","id":"nt/kk21vc","slide":4,"text":""}
+{"kind":"slide","id":"sl/n4p66i","slide":5,"title":"Growth & Revenue","textShapes":10}
+{"kind":"textbox","id":"sh/5sneloj2","slide":5,"text":"Growth & Revenue","textPreview":"Growth & Revenue","textChars":16,"textLines":1,"bbox":[72,28,420,24]}
+{"kind":"textbox","id":"sh/u54zidon","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1120,28,88,24]}
+{"kind":"shape","id":"sh/nqxs72x4","slide":5,"bbox":[72,55,1136,1.5]}
+{"kind":"textbox","id":"sh/czed8v6p","slide":5,"text":"Media Buyers و Product Manager لازم يشتغلوا كحلقة واحدة","textPreview":"Media Buyers و Product Manager لازم يشتغلوا كحلقة واحدة","textChars":55,"textLines":1,"bbox":[72,78,1136,54]}
+{"kind":"shape","id":"sh/5kb6xkf6","slide":5,"bbox":[72,165,1136,72]}
+{"kind":"shape","id":"sh/ytsvu9kn","slide":5,"bbox":[1200,175,4,52]}
+{"kind":"textbox","id":"sh/neloj2t8","slide":5,"text":"Media Buyers","textPreview":"Media Buyers","textChars":12,"textLines":1,"bbox":[900,183,280,32]}
+{"kind":"textbox","id":"sh/gn29gr2p","slide":5,"text":"خالد · شروق مختار","textPreview":"خالد · شروق مختار","textChars":17,"textLines":1,"bbox":[620,183,250,32]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":5,"text":"تشغيل الحملات، متابعة الأرقام، إيقاف الخاسر، واختبار الرسائل والكرييتف.","textPreview":"تشغيل الحملات، متابعة الأرقام، إيقاف الخاسر، واختبار الرسائل والكرييتف.","textChars":71,"textLines":1,"bbox":[105,181,485,44]}
+{"kind":"shape","id":"sh/d8bat47y","slide":5,"bbox":[72,258,1136,72]}
+{"kind":"shape","id":"sh/knih4byh","slide":5,"bbox":[1200,268,4,52]}
+{"kind":"textbox","id":"sh/v6psfil0","slide":5,"text":"Product Manager","textPreview":"Product Manager","textChars":15,"textLines":1,"bbox":[900,276,280,32]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":5,"text":"حمزة","textPreview":"حمزة","textChars":4,"textLines":1,"bbox":[620,276,250,32]}
+{"kind":"textbox","id":"sh/d0z61032","slide":5,"text":"تحديد المنتج، السعر، العرض، المخزون، وتارجت الأوردرات.","textPreview":"تحديد المنتج، السعر، العرض، المخزون، وتارجت الأوردرات.","textChars":54,"textLines":1,"bbox":[105,274,485,44]}
+{"kind":"shape","id":"sh/kf6dcbul","slide":5,"bbox":[150,390,980,140]}
+{"kind":"textbox","id":"sh/vu9knih4","slide":5,"text":"• حمزة يوضح ماذا نبيع وبأي أولوية.\n• Media Buyers يحولوا ده إلى حملات واختبارات.\n• الأرقام ترجع يوميًا عشان القرار يبقى سريع.\n• أي مشكلة في المنتج أو العرض أو المخزون تتصعد بدري.","textPreview":"• حمزة يوضح ماذا نبيع وبأي أولوية. | • Media Buyers يحولوا ده إلى حملات واختبارات. | • الأرقام ترجع يوميًا عشان القرار يبقى سريع. | • أي ...","textChars":178,"textLines":4,"bbox":[190,416,900,92]}
+{"kind":"notes","id":"nt/n4p66i","slide":5,"text":""}
+{"kind":"slide","id":"sl/ojvfrr","slide":6,"title":"Growth & Revenue","textShapes":11}
+{"kind":"textbox","id":"sh/54zidony","slide":6,"text":"Growth & Revenue","textPreview":"Growth & Revenue","textChars":16,"textLines":1,"bbox":[72,28,420,24]}
+{"kind":"textbox","id":"sh/udg7adsj","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1120,28,88,24]}
+{"kind":"shape","id":"sh/nyd0z610","slide":6,"bbox":[72,55,1136,1.5]}
+{"kind":"textbox","id":"sh/cvixczed","slide":6,"text":"تنفيذ Growth يعتمد على قرارات يومية واضحة","textPreview":"تنفيذ Growth يعتمد على قرارات يومية واضحة","textChars":41,"textLines":1,"bbox":[72,78,1136,54]}
+{"kind":"shape","id":"sh/5gbq1ory","slide":6,"bbox":[815,160,295,138]}
+{"kind":"textbox","id":"sh/upwb2hwf","slide":6,"text":"خالد","textPreview":"خالد","textChars":4,"textLines":1,"bbox":[837,180,251,34]}
+{"kind":"textbox","id":"sh/nap4r65w","slide":6,"text":"Media Buyer","textPreview":"Media Buyer","textChars":11,"textLines":1,"bbox":[837,222,251,60]}
+{"kind":"shape","id":"sh/c7u54zid","slide":6,"bbox":[495,160,295,138]}
+{"kind":"textbox","id":"sh/1orytsvu","slide":6,"text":"شروق مختار","textPreview":"شروق مختار","textChars":10,"textLines":1,"bbox":[517,180,251,34]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":6,"text":"Media Buyer","textPreview":"Media Buyer","textChars":11,"textLines":1,"bbox":[517,222,251,60]}
+{"kind":"shape","id":"sh/wfyxobm5","slide":6,"bbox":[175,160,295,138]}
+{"kind":"textbox","id":"sh/7u54zido","slide":6,"text":"حمزة","textPreview":"حمزة","textChars":4,"textLines":1,"bbox":[197,180,251,34]}
+{"kind":"textbox","id":"sh/ed8bat47","slide":6,"text":"Product Manager","textPreview":"Product Manager","textChars":15,"textLines":1,"bbox":[197,222,251,60]}
+{"kind":"textbox","id":"sh/lc7u54zi","slide":6,"text":"المطلوب من النظام","textPreview":"المطلوب من النظام","textChars":17,"textLines":1,"bbox":[840,365,270,34]}
+{"kind":"textbox","id":"sh/wra5gbq1","slide":6,"text":"• أرقام واضحة\n• قرارات يومية مبنية على قواعد\n• تصعيد سريع عند وجود مشكلة في المنتج أو العرض أو القياس\n• تسليم أرقام مختصرة للتقرير الأسبوعي","textPreview":"• أرقام واضحة | • قرارات يومية مبنية على قواعد | • تصعيد سريع عند وجود مشكلة في المنتج أو العرض أو القياس | • تسليم أرقام مختصرة للتقرير ...","textChars":139,"textLines":4,"bbox":[225,410,885,122]}
+{"kind":"notes","id":"nt/ojvfrr","slide":6,"text":""}
+{"kind":"slide","id":"sl/n1u8pp","slide":7,"title":"Content and Branding","textShapes":10}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":7,"text":"Content and Branding","textPreview":"Content and Branding","textChars":20,"textLines":1,"bbox":[72,28,420,24]}
+{"kind":"textbox","id":"sh/hoza1gvy","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1120,28,88,24]}
+{"kind":"shape","id":"sh/s36hcrmh","slide":7,"bbox":[72,55,1136,1.5]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":7,"text":"Content and Branding يحافظ على الصورة ويساعد البيع","textPreview":"Content and Branding يحافظ على الصورة ويساعد البيع","textChars":50,"textLines":1,"bbox":[72,78,1136,54]}
+{"kind":"textbox","id":"sh/ap4r65wj","slide":7,"text":"مهمة النظام","textPreview":"مهمة النظام","textChars":11,"textLines":1,"bbox":[905,155,250,34]}
+{"kind":"textbox","id":"sh/hgn29gr2","slide":7,"text":"إنتاج محتوى يساعد البيع ويبني الثقة ويحافظ على هوية كل براند.","textPreview":"إنتاج محتوى يساعد البيع ويبني الثقة ويحافظ على هوية كل براند.","textChars":61,"textLines":1,"bbox":[250,195,905,66]}
+{"kind":"shape","id":"sh/svu9knih","slide":7,"bbox":[685,330,360,150]}
+{"kind":"textbox","id":"sh/3ylc7u54","slide":7,"text":"Media Team","textPreview":"Media Team","textChars":10,"textLines":1,"bbox":[707,350,316,34]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":7,"text":"إنتاج وتصوير ومونتاج الأصول المطلوبة للمحتوى والإعلانات","textPreview":"إنتاج وتصوير ومونتاج الأصول المطلوبة للمحتوى والإعلانات","textChars":55,"textLines":1,"bbox":[707,392,316,72]}
+{"kind":"shape","id":"sh/w7mp0bi9","slide":7,"bbox":[235,330,360,150]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":7,"text":"Content Team","textPreview":"Content Team","textChars":12,"textLines":1,"bbox":[257,350,316,34]}
+{"kind":"textbox","id":"sh/e1w7mp0b","slide":7,"text":"أفكار ورسائل ومحتوى يشرح ويقنع العميل","textPreview":"أفكار ورسائل ومحتوى يشرح ويقنع العميل","textChars":37,"textLines":1,"bbox":[257,392,316,72]}
+{"kind":"textbox","id":"sh/7mp0bi9s","slide":7,"text":"المخرج المطلوب: محتوى جاهز في معاده، مقنع للعميل المناسب، ومتسق مع كل براند.","textPreview":"المخرج المطلوب: محتوى جاهز في معاده، مقنع للعميل المناسب، ومتسق مع كل براند.","textChars":76,"textLines":1,"bbox":[175,555,930,44]}
+{"kind":"notes","id":"nt/n1u8pp","slide":7,"text":""}
+{"kind":"slide","id":"sl/ktclwk","slide":8,"title":"Content and Branding","textShapes":13}
+{"kind":"textbox","id":"sh/sji5snel","slide":8,"text":"Content and Branding","textPreview":"Content and Branding","textChars":20,"textLines":1,"bbox":[72,28,420,24]}
+{"kind":"textbox","id":"sh/3ylc7u54","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1120,28,88,24]}
+{"kind":"shape","id":"sh/adsji5sn","slide":8,"bbox":[72,55,1136,1.5]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":8,"text":"Media Team يجهز الأصول البصرية","textPreview":"Media Team يجهز الأصول البصرية","textChars":30,"textLines":1,"bbox":[72,78,1136,54]}
+{"kind":"shape","id":"sh/s72x4nap","slide":8,"bbox":[72,156,1136,72]}
+{"kind":"shape","id":"sh/3m94fu18","slide":8,"bbox":[1200,166,4,52]}
+{"kind":"textbox","id":"sh/a5gbq1or","slide":8,"text":"Editor - Team Leader","textPreview":"Editor - Team Leader","textChars":20,"textLines":1,"bbox":[900,174,280,32]}
+{"kind":"textbox","id":"sh/hoza1gvy","slide":8,"text":"مصطفى اسامه","textPreview":"مصطفى اسامه","textChars":11,"textLines":1,"bbox":[620,174,250,32]}
+{"kind":"textbox","id":"sh/s36hcrmh","slide":8,"text":"تشغيل خط الإنتاج البصري، مراجعة الجودة، ومونتاج الإعلانات والفيديوهات.","textPreview":"تشغيل خط الإنتاج البصري، مراجعة الجودة، ومونتاج الإعلانات والفيديوهات.","textChars":70,"textLines":1,"bbox":[105,172,485,44]}
+{"kind":"shape","id":"sh/q1orytsv","slide":8,"bbox":[72,242,1136,72]}
+{"kind":"shape","id":"sh/fmlkjm1c","slide":8,"bbox":[1200,252,4,52]}
+{"kind":"textbox","id":"sh/87ed8bat","slide":8,"text":"Editor","textPreview":"Editor","textChars":6,"textLines":1,"bbox":[900,260,280,32]}
+{"kind":"textbox","id":"sh/xs72x4na","slide":8,"text":"مصطفى شريف","textPreview":"مصطفى شريف","textChars":10,"textLines":1,"bbox":[620,260,250,32]}
+{"kind":"textbox","id":"sh/qtcj6tov","slide":8,"text":"مونتاج الفيديوهات وتجهيز المقاسات المطلوبة للمنصات.","textPreview":"مونتاج الفيديوهات وتجهيز المقاسات المطلوبة للمنصات.","textChars":51,"textLines":1,"bbox":[105,258,485,44]}
+{"kind":"shape","id":"sh/je9cvixc","slide":8,"bbox":[72,328,1136,72]}
+{"kind":"shape","id":"sh/8z25kb6x","slide":8,"bbox":[1200,338,4,52]}
+{"kind":"textbox","id":"sh/1gvy90je","slide":8,"text":"Photographer","textPreview":"Photographer","textChars":12,"textLines":1,"bbox":[900,346,280,32]}
+{"kind":"textbox","id":"sh/qpg3ex0n","slide":8,"text":"شمس","textPreview":"شمس","textChars":3,"textLines":1,"bbox":[620,346,250,32]}
+{"kind":"textbox","id":"sh/fa9w3m94","slide":8,"text":"تصوير المنتجات والفيديوهات وتسليم خامات قابلة للاستخدام.","textPreview":"تصوير المنتجات والفيديوهات وتسليم خامات قابلة للاستخدام.","textChars":56,"textLines":1,"bbox":[105,344,485,44]}
+{"kind":"textbox","id":"sh/re1w7mp0","slide":8,"text":"• تصوير المنتجات والفيديوهات\n• مونتاج الفيديوهات والإعلانات\n• تسليم الأصول المطلوبة للحملات والنشر","textPreview":"• تصوير المنتجات والفيديوهات | • مونتاج الفيديوهات والإعلانات | • تسليم الأصول المطلوبة للحملات والنشر","textChars":98,"textLines":3,"bbox":[190,500,900,90]}
+{"kind":"notes","id":"nt/ktclwk","slide":8,"text":""}
+{"kind":"slide","id":"sl/s8drjp","slide":9,"title":"Content and Branding","textShapes":11}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":9,"text":"Content and Branding","textPreview":"Content and Branding","textChars":20,"textLines":1,"bbox":[72,28,420,24]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1120,28,88,24]}
+{"kind":"shape","id":"sh/h0fepkzu","slide":9,"bbox":[72,55,1136,1.5]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":9,"text":"Content Team يحول المنتج إلى رسالة","textPreview":"Content Team يحول المنتج إلى رسالة","textChars":34,"textLines":1,"bbox":[72,78,1136,54]}
+{"kind":"shape","id":"sh/z61032ls","slide":9,"bbox":[72,170,1136,72]}
+{"kind":"shape","id":"sh/orytsvu9","slide":9,"bbox":[1200,180,4,52]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":9,"text":"Content Creator - Team Leader","textPreview":"Content Creator - Team Leader","textChars":29,"textLines":1,"bbox":[900,188,280,32]}
+{"kind":"textbox","id":"sh/6xkf6dcb","slide":9,"text":"شروق شمس","textPreview":"شروق شمس","textChars":8,"textLines":1,"bbox":[620,188,250,32]}
+{"kind":"textbox","id":"sh/zed8v6ps","slide":9,"text":"أفكار المحتوى، الرسائل، الزوايا، ومتابعة خروج المحتوى بصورة متسقة.","textPreview":"أفكار المحتوى، الرسائل، الزوايا، ومتابعة خروج المحتوى بصورة متسقة.","textChars":66,"textLines":1,"bbox":[105,186,485,44]}
+{"kind":"shape","id":"sh/n29gr2p8","slide":9,"bbox":[72,265,1136,72]}
+{"kind":"shape","id":"sh/yhgn29gr","slide":9,"bbox":[1200,275,4,52]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":9,"text":"Content Creator","textPreview":"Content Creator","textChars":15,"textLines":1,"bbox":[900,283,280,32]}
+{"kind":"textbox","id":"sh/gn29gr2p","slide":9,"text":"احمد حسام","textPreview":"احمد حسام","textChars":9,"textLines":1,"bbox":[620,283,250,32]}
+{"kind":"textbox","id":"sh/nuxc3ylc","slide":9,"text":"تنفيذ أفكار المحتوى والريلز والمحتوى السريع حسب الأولويات.","textPreview":"تنفيذ أفكار المحتوى والريلز والمحتوى السريع حسب الأولويات.","textChars":58,"textLines":1,"bbox":[105,281,485,44]}
+{"kind":"textbox","id":"sh/y90je9cv","slide":9,"text":"المسؤوليات العامة","textPreview":"المسؤوليات العامة","textChars":17,"textLines":1,"bbox":[880,395,260,32]}
+{"kind":"textbox","id":"sh/5wjudg7a","slide":9,"text":"• أفكار المحتوى\n• كتابة الكابشن والاسكريبتات\n• صياغة الرسائل والزوايا\n• تجهيز محتوى مناسب للنشر والإعلانات\n• متابعة التأثير مع Growth","textPreview":"• أفكار المحتوى | • كتابة الكابشن والاسكريبتات | • صياغة الرسائل والزوايا | • تجهيز محتوى مناسب للنشر والإعلانات | • متابعة التأثير مع Gr...","textChars":133,"textLines":5,"bbox":[210,438,930,126]}
+{"kind":"notes","id":"nt/s8drjp","slide":9,"text":""}
+{"kind":"slide","id":"sl/7zhbjq","slide":10,"title":"Marketing Operations","textShapes":6}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":10,"text":"Marketing Operations","textPreview":"Marketing Operations","textChars":20,"textLines":1,"bbox":[72,28,420,24]}
+{"kind":"textbox","id":"sh/b6xkf6dc","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1120,28,88,24]}
+{"kind":"shape","id":"sh/il0rqd4v","slide":10,"bbox":[72,55,1136,1.5]}
+{"kind":"textbox","id":"sh/t47y1kre","slide":10,"text":"Marketing Operations يمنع الشغل من التوهان","textPreview":"Marketing Operations يمنع الشغل من التوهان","textChars":42,"textLines":1,"bbox":[72,78,1136,54]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":10,"text":"مهمة النظام","textPreview":"مهمة النظام","textChars":11,"textLines":1,"bbox":[900,155,250,34]}
+{"kind":"textbox","id":"sh/byhgn29g","slide":10,"text":"تخلي الشغل يتحرك من غير فوضى، وكل مهمة لها صاحب ومعاد وحالة واضحة.","textPreview":"تخلي الشغل يتحرك من غير فوضى، وكل مهمة لها صاحب ومعاد وحالة واضحة.","textChars":66,"textLines":1,"bbox":[250,195,900,70]}
+{"kind":"textbox","id":"sh/idonyd0z","slide":10,"text":"• Product Listing system and Shopify\n• التأكد من وضوح كل المهام\n• متابعة المهام والمواعيد\n• النشر والجدولة على السوشيال\n• تصميم وتهيئة الموقع\n• تجميع التقرير الأسبوعي","textPreview":"• Product Listing system and Shopify | • التأكد من وضوح كل المهام | • متابعة المهام والمواعيد | • النشر والجدولة على السوشيال | • تصميم و...","textChars":166,"textLines":6,"bbox":[180,330,940,182]}
+{"kind":"notes","id":"nt/7zhbjq","slide":10,"text":""}
+{"kind":"slide","id":"sl/hrdzsm","slide":11,"title":"Marketing Operations","textShapes":11}
+{"kind":"textbox","id":"sh/qd4vmtwr","slide":11,"text":"Marketing Operations","textPreview":"Marketing Operations","textChars":20,"textLines":1,"bbox":[72,28,420,24]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":11,"text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1120,28,88,24]}
+{"kind":"shape","id":"sh/8jqh0fep","slide":11,"bbox":[72,55,1136,1.5]}
+{"kind":"textbox","id":"sh/fa9w3m94","slide":11,"text":"Operations يملك حركة المهام والموقع","textPreview":"Operations يملك حركة المهام والموقع","textChars":35,"textLines":1,"bbox":[72,78,1136,54]}
+{"kind":"shape","id":"sh/qpg3ex0n","slide":11,"bbox":[72,180,1136,72]}
+{"kind":"shape","id":"sh/xczed8v6","slide":11,"bbox":[1200,190,4,52]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":11,"text":"Social Media Specialist and Traffic Manager","textPreview":"Social Media Specialist and Traffic Manager","textChars":43,"textLines":1,"bbox":[900,198,280,32]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":11,"text":"سارة","textPreview":"سارة","textChars":4,"textLines":1,"bbox":[620,198,250,32]}
+{"kind":"textbox","id":"sh/qtcj6tov","slide":11,"text":"النشر والجدولة، متابعة حركة المهام، استقبال الـ Briefs، وتجميع التقرير.","textPreview":"النشر والجدولة، متابعة حركة المهام، استقبال الـ Briefs، وتجميع التقرير.","textChars":71,"textLines":1,"bbox":[105,196,485,44]}
+{"kind":"shape","id":"sh/svu9knih","slide":11,"bbox":[72,282,1136,72]}
+{"kind":"shape","id":"sh/hgn29gr2","slide":11,"bbox":[1200,292,4,52]}
+{"kind":"textbox","id":"sh/ap4r65wj","slide":11,"text":"Website Admin","textPreview":"Website Admin","textChars":13,"textLines":1,"bbox":[900,300,280,32]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":11,"text":"فريدة","textPreview":"فريدة","textChars":5,"textLines":1,"bbox":[620,300,250,32]}
+{"kind":"textbox","id":"sh/s36hcrmh","slide":11,"text":"الموقع، Shopify، Product Listing، صفحات المنتجات، وتحديثات الموقع.","textPreview":"الموقع، Shopify، Product Listing، صفحات المنتجات، وتحديثات الموقع.","textChars":66,"textLines":1,"bbox":[105,298,485,44]}
+{"kind":"shape","id":"sh/hoza1gvy","slide":11,"bbox":[160,430,960,104]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":11,"text":"أي طلب جديد يدخل من خلال النظام، مش من خلال تكليف مباشر لشخص.","textPreview":"أي طلب جديد يدخل من خلال النظام، مش من خلال تكليف مباشر لشخص.","textChars":61,"textLines":1,"bbox":[205,456,870,34]}
+{"kind":"textbox","id":"sh/zidonyd0","slide":11,"text":"كل منتج لازم يكون له Brief - Tagline - Minimum ROAS","textPreview":"كل منتج لازم يكون له Brief - Tagline - Minimum ROAS","textChars":51,"textLines":1,"bbox":[205,498,870,30]}
+{"kind":"notes","id":"nt/hrdzsm","slide":11,"text":""}
+{"kind":"slide","id":"sl/ucsut9","slide":12,"title":"Backups","textShapes":6}
+{"kind":"textbox","id":"sh/bat47y1k","slide":12,"text":"Backups","textPreview":"Backups","textChars":7,"textLines":1,"bbox":[72,28,420,24]}
+{"kind":"textbox","id":"sh/4vmtwra5","slide":12,"text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1120,28,88,24]}
+{"kind":"shape","id":"sh/tgfmlkjm","slide":12,"bbox":[72,55,1136,1.5]}
+{"kind":"textbox","id":"sh/m1cfa9w3","slide":12,"text":"البدائل هدفها استمرار الشغل","textPreview":"البدائل هدفها استمرار الشغل","textChars":27,"textLines":1,"bbox":[72,78,1136,54]}
+{"kind":"textbox","id":"sh/bm58z25k","slide":12,"text":"الهدف من البدائل مش إن كل شخص يعمل شغل كل الناس.","textPreview":"الهدف من البدائل مش إن كل شخص يعمل شغل كل الناس.","textChars":48,"textLines":1,"bbox":[235,150,810,42]}
+{"kind":"textbox","id":"sh/47y1kre1","slide":12,"text":"• لو شخص غاب الشغل مايقفش\n• لو الضغط زاد يبقى فيه دعم معروف\n• لو مهمة حرجة اتأخرت نعرف مين يتدخل\n• لو في معرفة محصورة عند شخص واحد، نوثقها وننقل جزء منها","textPreview":"• لو شخص غاب الشغل مايقفش | • لو الضغط زاد يبقى فيه دعم معروف | • لو مهمة حرجة اتأخرت نعرف مين يتدخل | • لو في معرفة محصورة عند شخص واحد،...","textChars":153,"textLines":4,"bbox":[225,250,840,132]}
+{"kind":"textbox","id":"sh/tsvu9kni","slide":12,"text":"البديل هو ضمان استمرارية، مش تغيير دائم في الدور.","textPreview":"البديل هو ضمان استمرارية، مش تغيير دائم في الدور.","textChars":49,"textLines":1,"bbox":[245,470,790,54]}
+{"kind":"notes","id":"nt/ucsut9","slide":12,"text":""}
+{"kind":"slide","id":"sl/ravmyb","slide":13,"title":"Operating Rules","textShapes":5}
+{"kind":"textbox","id":"sh/32lszqtc","slide":13,"text":"Operating Rules","textPreview":"Operating Rules","textChars":15,"textLines":1,"bbox":[72,28,420,24]}
+{"kind":"textbox","id":"sh/sneloj2t","slide":13,"text":"13","textPreview":"13","textChars":2,"textLines":1,"bbox":[1120,28,88,24]}
+{"kind":"shape","id":"sh/l87ed8ba","slide":13,"bbox":[72,55,1136,1.5]}
+{"kind":"textbox","id":"sh/at47y1kr","slide":13,"text":"قواعد التشغيل بسيطة ومهمة","textPreview":"قواعد التشغيل بسيطة ومهمة","textChars":25,"textLines":1,"bbox":[72,78,1136,54]}
+{"kind":"textbox","id":"sh/3ex0nuxc","slide":13,"text":"• مفيش شغل بدون Brief واضح\n• مفيش مهمة بدون صاحب ومعاد\n• الطلبات تدخل من بورد الطلبات\n• الأولويات تتراجع أسبوعيًا\n• الأرقام تتسلم في معاد ثابت\n• أي مشكلة تعطل البيع أو التسليم تتصعد بدري","textPreview":"• مفيش شغل بدون Brief واضح | • مفيش مهمة بدون صاحب ومعاد | • الطلبات تدخل من بورد الطلبات | • الأولويات تتراجع أسبوعيًا | • الأرقام تتسلم...","textChars":186,"textLines":6,"bbox":[205,165,870,220]}
+{"kind":"textbox","id":"sh/szqtcj6t","slide":13,"text":"القواعد دي هدفها تسهيل الشغل، مش تعقيده.","textPreview":"القواعد دي هدفها تسهيل الشغل، مش تعقيده.","textChars":40,"textLines":1,"bbox":[265,510,750,46]}
+{"kind":"notes","id":"nt/ravmyb","slide":13,"text":""}
+{"kind":"slide","id":"sl/8kdawr","slide":14,"title":"Next Steps","textShapes":5}
+{"kind":"textbox","id":"sh/neloj2t8","slide":14,"text":"Next Steps","textPreview":"Next Steps","textChars":10,"textLines":1,"bbox":[72,28,420,24]}
+{"kind":"textbox","id":"sh/czed8v6p","slide":14,"text":"14","textPreview":"14","textChars":2,"textLines":1,"bbox":[1120,28,88,24]}
+{"kind":"shape","id":"sh/5kb6xkf6","slide":14,"bbox":[72,55,1136,1.5]}
+{"kind":"textbox","id":"sh/u54zidon","slide":14,"text":"الأسبوع القادم يبدأ بطريقة أوضح","textPreview":"الأسبوع القادم يبدأ بطريقة أوضح","textChars":31,"textLines":1,"bbox":[72,78,1136,54]}
+{"kind":"textbox","id":"sh/nqxs72x4","slide":14,"text":"• كل شخص يعرف النظام الأساسي اللي شغله داخله\n• الطلبات الجديدة تدخل بطريقة أوضح\n• كل مهمة يبقى لها Brief وصاحب ومعاد\n• التقرير الأسبوعي يبقى مصدر واحد للأرقام\n• مشاكل التأخير أو الضغط تظهر بدري\n• نبدأ توثيق المهام الحرجة والبدائل","textPreview":"• كل شخص يعرف النظام الأساسي اللي شغله داخله | • الطلبات الجديدة تدخل بطريقة أوضح | • كل مهمة يبقى لها Brief وصاحب ومعاد | • التقرير الأس...","textChars":229,"textLines":6,"bbox":[200,165,880,224]}
+{"kind":"textbox","id":"sh/cbulwval","slide":14,"text":"مش مطلوب الكمال من أول أسبوع. المطلوب إننا نبدأ بنفس الطريقة ونحسنها.","textPreview":"مش مطلوب الكمال من أول أسبوع. المطلوب إننا نبدأ بنفس الطريقة ونحسنها.","textChars":69,"textLines":1,"bbox":[205,510,870,58]}
+{"kind":"notes","id":"nt/8kdawr","slide":14,"text":""}
+{"kind":"slide","id":"sl/egwbut","slide":15,"title":"Scope","textShapes":5}
+{"kind":"textbox","id":"sh/eloj2t83","slide":15,"text":"Scope","textPreview":"Scope","textChars":5,"textLines":1,"bbox":[72,28,420,24]}
+{"kind":"textbox","id":"sh/lc7u54zi","slide":15,"text":"15","textPreview":"15","textChars":2,"textLines":1,"bbox":[1120,28,88,24]}
+{"kind":"shape","id":"sh/wra5gbq1","slide":15,"bbox":[72,55,1136,1.5]}
+{"kind":"textbox","id":"sh/7u54zido","slide":15,"text":"الهيكلة دي قابلة للتجربة والتعديل","textPreview":"الهيكلة دي قابلة للتجربة والتعديل","textChars":33,"textLines":1,"bbox":[72,78,1136,54]}
+{"kind":"textbox","id":"sh/ed8bat47","slide":15,"text":"• مش هنحول العرض ده لعقد ثابت\n• مش هنقفل الأدوار بشكل نهائي\n• مش هنقيس الناس بدرجات أو مسميات كبيرة\n• مش هندخل في Job Descriptions طويلة\n• مش هنمنع التغيير لو الواقع أثبت إن في طريقة أفضل","textPreview":"• مش هنحول العرض ده لعقد ثابت | • مش هنقفل الأدوار بشكل نهائي | • مش هنقيس الناس بدرجات أو مسميات كبيرة | • مش هندخل في Job Descriptions ...","textChars":187,"textLines":5,"bbox":[220,170,840,178]}
+{"kind":"shape","id":"sh/l0rqd4vm","slide":15,"bbox":[250,455,780,88]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":15,"text":"ده نظام تشغيل قابل للتجربة، مش نهاية التطوير.","textPreview":"ده نظام تشغيل قابل للتجربة، مش نهاية التطوير.","textChars":45,"textLines":1,"bbox":[292,484,700,38]}
+{"kind":"notes","id":"nt/egwbut","slide":15,"text":""}
+{"kind":"slide","id":"sl/td92jc","slide":16,"title":"Review","textShapes":10}
+{"kind":"textbox","id":"sh/m58z25kb","slide":16,"text":"Review","textPreview":"Review","textChars":6,"textLines":1,"bbox":[72,28,420,24]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":16,"text":"16","textPreview":"16","textChars":2,"textLines":1,"bbox":[1120,28,88,24]}
+{"kind":"shape","id":"sh/4byhgn29","slide":16,"bbox":[72,55,1136,1.5]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":16,"text":"هنراجع النظام بعد فترة تشغيل قصيرة","textPreview":"هنراجع النظام بعد فترة تشغيل قصيرة","textChars":34,"textLines":1,"bbox":[72,78,1136,54]}
+{"kind":"shape","id":"sh/mhk3q5o7","slide":16,"bbox":[175,165,445,70]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":16,"text":"هل الطلبات بقت أوضح؟","textPreview":"هل الطلبات بقت أوضح؟","textChars":20,"textLines":1,"bbox":[197,185,401,34]}
+{"kind":"shape","id":"sh/4nap4r65","slide":16,"bbox":[197,227,401,-8]}
+{"kind":"shape","id":"sh/bat47y1k","slide":16,"bbox":[660,165,445,70]}
+{"kind":"textbox","id":"sh/mp0bi9s3","slide":16,"text":"هل التسليمات بقت أسرع؟","textPreview":"هل التسليمات بقت أسرع؟","textChars":22,"textLines":1,"bbox":[682,185,401,34]}
+{"kind":"shape","id":"sh/4byhgn29","slide":16,"bbox":[682,227,401,-8]}
+{"kind":"shape","id":"sh/twra5gbq","slide":16,"bbox":[175,261,445,70]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":16,"text":"هل الأرقام بتوصل في معادها؟","textPreview":"هل الأرقام بتوصل في معادها؟","textChars":27,"textLines":1,"bbox":[197,281,401,34]}
+{"kind":"shape","id":"sh/bq1oryts","slide":16,"bbox":[197,323,401,-8]}
+{"kind":"shape","id":"sh/4nap4r65","slide":16,"bbox":[660,261,445,70]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":16,"text":"هل في شخص عليه ضغط زائد؟","textPreview":"هل في شخص عليه ضغط زائد؟","textChars":24,"textLines":1,"bbox":[682,281,401,34]}
+{"kind":"shape","id":"sh/mhk3q5o7","slide":16,"bbox":[682,323,401,-8]}
+{"kind":"shape","id":"sh/b2hwfyxo","slide":16,"bbox":[175,357,445,70]}
+{"kind":"textbox","id":"sh/4vmtwra5","slide":16,"text":"هل في بديل مش جاهز؟","textPreview":"هل في بديل مش جاهز؟","textChars":19,"textLines":1,"bbox":[197,377,401,34]}
+{"kind":"shape","id":"sh/tgfmlkjm","slide":16,"bbox":[197,419,401,-8]}
+{"kind":"shape","id":"sh/xc3ylc7u","slide":16,"bbox":[660,357,445,70]}
+{"kind":"textbox","id":"sh/4r65wjud","slide":16,"text":"هل تقسيم البراندات محتاج تعديل؟","textPreview":"هل تقسيم البراندات محتاج تعديل؟","textChars":31,"textLines":1,"bbox":[682,377,401,34]}
+{"kind":"shape","id":"sh/f6dcbulw","slide":16,"bbox":[682,419,401,-8]}
+{"kind":"textbox","id":"sh/mlkjm1cf","slide":16,"text":"المراجعة هدفها تحسين النظام، مش تثبيت أخطاء.","textPreview":"المراجعة هدفها تحسين النظام، مش تثبيت أخطاء.","textChars":44,"textLines":1,"bbox":[250,535,780,42]}
+{"kind":"notes","id":"nt/td92jc","slide":16,"text":""}
+{"kind":"slide","id":"sl/hvyglx","slide":17,"title":"الخلاصة","textShapes":4}
+{"kind":"shape","id":"sh/c7u54zid","slide":17,"bbox":[0,0,1280,16]}
+{"kind":"textbox","id":"sh/jm1cfa9w","slide":17,"text":"الخلاصة","textPreview":"الخلاصة","textChars":7,"textLines":1,"bbox":[180,105,920,60]}
+{"kind":"textbox","id":"sh/u18jqh0f","slide":17,"text":"نخلي التسويق يشتغل كنظام واضح، مش كمجموعة طلبات متفرقة.","textPreview":"نخلي التسويق يشتغل كنظام واضح، مش كمجموعة طلبات متفرقة.","textChars":55,"textLines":1,"bbox":[190,205,900,64]}
+{"kind":"textbox","id":"sh/1032lszq","slide":17,"text":"• كل شخص يعرف دوره في حركة الشغل\n• كل طلب يدخل بطريقة واضحة\n• كل تسليم له صاحب ومعاد\n• كل وظيفة حرجة لها بديل\n• كل أسبوع نتعلم من الأرقام ونحسن الطريقة","textPreview":"• كل شخص يعرف دوره في حركة الشغل | • كل طلب يدخل بطريقة واضحة | • كل تسليم له صاحب ومعاد | • كل وظيفة حرجة لها بديل | • كل أسبوع نتعلم من...","textChars":151,"textLines":5,"bbox":[230,325,820,160]}
+{"kind":"textbox","id":"sh/cfa9w3m9","slide":17,"text":"دي بداية تنظيم، وليست نهاية التطوير.","textPreview":"دي بداية تنظيم، وليست نهاية التطوير.","textChars":36,"textLines":1,"bbox":[260,570,760,44]}
+{"kind":"notes","id":"nt/hvyglx","slide":17,"text":""}
